@@ -3,6 +3,26 @@
   "repository": "Saudade-Li/power-ate-releases",
   "releases": [
     {
+      "tag_name": "v0.2.0b14",
+      "prerelease": true,
+      "draft": false,
+      "body": "# Power ATE 0.2.0b14 · 更新网络容错与发布体验升级\n\n本版重点增强了国内网络环境下的在线更新可靠性，并完成了自动化发布与回归体系升级（完整保留 0.2.0b13 的 Win11 Fluent 多机联调工作台、并发通信修复及示波器/DC 源/电子负载全部功能）。\n\n- **更新清单网络容错回退（国内网络优化）**：程序检查更新时，如直连 `raw.githubusercontent.com` 遇到断连、超时、网络波动或服务端异常，会自动回退至匿名 GitHub REST API 拉取同一份签名更新清单；全程保持无凭据匿名访问、4 MiB 响应限额、仓库归属校验、60 秒本地缓存、限流退避提示与 RSA-3072 发布签名校验。\n- **发布验证与质量门禁强化**：全面升级发版前隔离回归与构建核验流水线，确保冻结程序模块、随包资源、SHA-256 摘要及发布签名逐项核对一致。\n\n## 下载与安装\n\n下载 `PowerATE-0.2.0b14-windows-x64-setup.exe`，同页 `.exe.sha256` 可核对文件。程序包含 Python 与 Qt，USB 仪器使用兼容的 64 位 NI-VISA 或 TekVISA。\n\n已有安装版可在“帮助 → 检查更新”选择“测试版（含稳定版）”，使用“下载并更新”。程序校验大小、SHA-256 和发布签名，等待任务释放连接后安装。手动安装前结束任务并正常退出旧程序，个人设置及导出文件保留在原目录。\n\n按 F1 查看完整操作指南，测试工况按仪器额定值、档位、探头和实际接线选择，结果结合原始记录与实测波形评估。\n",
+      "html_url": "https://github.com/Saudade-Li/power-ate-releases/releases/tag/v0.2.0b14",
+      "assets": [
+        {
+          "name": "PowerATE-0.2.0b14-windows-x64-setup.exe",
+          "state": "uploaded",
+          "size": 86051581,
+          "digest": "sha256:1517187284c4a848f45483d98021ecb677bdeb5cfc1d7a82a5aba78d4fe21cea",
+          "browser_download_url": "https://github.com/Saudade-Li/power-ate-releases/releases/download/v0.2.0b14/PowerATE-0.2.0b14-windows-x64-setup.exe"
+        }
+      ],
+      "update_signature": {
+        "key_id": "9bd2f30b3a87f7ffb45d00097c0e2f87840fe930c4079a0f799a2b036f72262b",
+        "signature": "AD8B6Gmx66wWdpcNVuH7t+IwXdqgv7c3BMFvOWppsy0oDLeBUytmdQ2Kjbl5kpdUnQj9hg029jLApoaxgk6kkaEgG089ccyI3+8wU6iQl4L2GBC+TusnZIbzhGV+j8km8yBmcIGugapC9U1qctThwLOV6CvBy1h7761y3zdjljp/ql9xK6ZdU+yJ7oPVKWuKBe0xRpvXN68lRHt6Z386GjBzoZk4jQAIHcTMLsPk3fqyGoLIt7LYRD0kN7MgB3CRDFlE1it4mD0vVM7IOvnkAmF85xBY21MXPmKVI62RAx1A8hGRlz0hL7c6EzPcDvBbI3iFoKY2rmtiJ2Duv/Bkn4n7OcZJrNlRPKVm1mamXjSEp1Mr4z9SSDNWyplH+mTeDWwhwtzf/faxlhKJjGdyxyBEDkU/4sV+V0BOazmI1BLqLCVzS50QGNsnpXz3s37cH5THyp2Cq4ewHV0UdWw9eCiAkTBvQArP+yCa3zuxH6uLd9hZRrQk32SishPVjHZv"
+      }
+    },
+    {
       "tag_name": "v0.2.0b13",
       "prerelease": true,
       "draft": false,
