@@ -3,6 +3,26 @@
   "repository": "Saudade-Li/power-ate-releases",
   "releases": [
     {
+      "tag_name": "v0.2.0b15",
+      "prerelease": true,
+      "draft": false,
+      "body": "# Power ATE 0.2.0b15 · 示波器反相/存储深度、双轴趋势曲线与主题切换提速\n\n本版重点新增示波器波形反相与水平存储深度校验，补全电子负载与 DC 源实时趋势曲线双 Y 轴刻度，修复右上角主题下拉框截断并大幅提升深浅色主题切换流畅度。\n\n- **示波器波形反相与水平存储深度校验**：通道页新增「波形反相」（`CHx:INVert`，适配 Tektronix DPO5034B 与 MDO3000/3 Series MDO）写入、回读与预设保存；水平页新增型号最大存储深度（DPO5034B 25M 及 `2RL/5RL/10RL` 选件扩展、MDO 10M）、最大采样率与有效时基范围说明，记录长度支持 `10k`、`1M`、`25M` 等单位输入并在编辑草稿时实时预估所需点数与提示只读/超限原因。\n- **实时趋势曲线双 Y 轴刻度补全**：电子负载与 DC 源共用的实时趋势曲线补全右侧电流 Y 轴刻度数值（与水平网格线一一对齐、按跨度自适应精度并动态计算左右轴宽、非负读数下界不再出现负刻度），并统一顶部联调总览栏未连接状态圆点样式。\n- **主题显示修复与深浅色切换提速**：修复右上角主题下拉框切换至“跟随系统”时文字显示不全的问题；深浅色主题与强调色切换改为可见区域优先、隐藏标签页与折叠区后台分片及按需同步，移除 `FluentCard` CPU 离屏阴影并改为自绘圆角边框，切换明显更流畅（由约 `470–508 ms` 降至约 `60–84 ms`）。\n\n## 下载与安装\n\n下载 `PowerATE-0.2.0b15-windows-x64-setup.exe`，同页 `.exe.sha256` 可核对文件。程序包含 Python 与 Qt，USB 仪器使用兼容的 64 位 NI-VISA 或 TekVISA。\n\n已有安装版可在“帮助 → 检查更新”选择“测试版（含稳定版）”，使用“下载并更新”。程序校验大小、SHA-256 和发布签名，等待任务释放连接后安装。手动安装前结束任务并正常退出旧程序，个人设置及导出文件保留在原目录。\n\n按 F1 查看完整操作指南，测试工况按仪器额定值、档位、探头和实际接线选择，结果结合原始记录与实测波形评估。\n",
+      "html_url": "https://github.com/Saudade-Li/power-ate-releases/releases/tag/v0.2.0b15",
+      "assets": [
+        {
+          "name": "PowerATE-0.2.0b15-windows-x64-setup.exe",
+          "state": "uploaded",
+          "size": 86084198,
+          "digest": "sha256:1c53281c563b3efb9dc838e05806076661fcf9e9e946f8f54f8826bfeb7c5c59",
+          "browser_download_url": "https://github.com/Saudade-Li/power-ate-releases/releases/download/v0.2.0b15/PowerATE-0.2.0b15-windows-x64-setup.exe"
+        }
+      ],
+      "update_signature": {
+        "key_id": "9bd2f30b3a87f7ffb45d00097c0e2f87840fe930c4079a0f799a2b036f72262b",
+        "signature": "hEWo78MRMRNnJUm3msCqo0KUkszcl/iGRNrXY0EReLqUIB3QYe8NNzr0UYvbHpIoXIoSy1rNynrIuoIgpuU91DrvhGersBPb42I89TYViBEIupk7HkyajdNouGsdNW8P75+VAiKS1eFfbIz+F4tpMX3T3BVO9pbiwwqTM0awk7tlxUOiDHSMstv3tvS+4QX10OpjGnPVSc0/3ZNGX7xOabO+1Heaou3KUp5anLrCHrxqnLgIFwdhZvbBCR5ZyNE8HgeUEYQ/jckCdrfZRcr0Rbx8xJE35O2hlmJZPSBSGCzVr+KjSAMbFMS8UGb52l+mUI3NOVDfRNmdveyiHOZDX3y6opheKrhc/6LS8R0snrN0g+uFC0Kis/xDSw5R4LmlSuvY4qO+JNcmvENo7Rpn7Ad/wKswrawVifGsuLe3SUSxozHafUuzCDwjocAgiOMCqryTBVwhS5If3zDj7W2S9EWOHTpaHBkyM3NS0AwDuxOIha6e8Y/JaVybXrHo1eaL"
+      }
+    },
+    {
       "tag_name": "v0.2.0b14",
       "prerelease": true,
       "draft": false,
